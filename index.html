@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Busy House — Montessori Educational Toy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-brand">Busy House</div>
+        <div class="loader-bar-wrap">
+            <div id="loader-bar"></div>
+        </div>
+        <div id="loader-percent">0%</div>
+    </div>
+
+    <!-- Fixed Header -->
+    <header class="site-header">
+        <nav>
+            <div class="logo">Busy House</div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#specs">Specifications</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Canvas for Video Frames - Visible immediately -->
+    <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <!-- Dark Overlay for Stats -->
+    <div id="dark-overlay"></div>
+
+    <!-- Scroll Container with Hero + Sections -->
+    <div id="scroll-container">
+
+        <!-- Section 0: Hero (starts immediately with video) -->
+        <section class="scroll-section section-hero align-left"
+                 data-enter="0" data-leave="20" data-animation="fade-up" data-persist="true">
+            <div class="section-inner">
+                <span class="section-label">Montessori Educational Toy</span>
+                <h1 class="hero-heading">
+                    <span class="word">Where</span>
+                    <span class="word">Learning</span>
+                    <span class="word">Meets</span>
+                    <span class="word">Play</span>
+                </h1>
+                <p class="hero-tagline">A beautifully crafted wooden busy house designed to inspire curiosity and develop essential skills for children aged 2-13.</p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn-primary">Shop Now</a>
+                    <a href="#features" class="btn-text">Explore Features <span class="arrow">→</span></a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- Section 1: Features Overview -->
+        <section class="scroll-section section-content align-left"
+                 data-enter="15" data-leave="30" data-animation="slide-left">
+            <div class="section-inner">
+                <span class="section-label">001 / Features</span>
+                <h2 class="section-heading">Thoughtfully Designed for Growing Minds</h2>
+                <p class="section-body">Every element of the Busy House is crafted to engage, educate, and inspire. From premium materials to modular design, we've considered every detail.</p>
+                <a href="#" class="section-link">Discover all features <span class="arrow">→</span></a>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Elements -->
+        <section class="scroll-section section-content align-left"
+                 data-enter="28" data-leave="42" data-animation="fade-up">
+            <div class="section-inner">
+                <span class="section-label">002 / Interactive</span>
+                <h2 class="section-heading">12+ Engaging Activities</h2>
+                <p class="section-body">Locks, latches, switches, buttons, and gears that captivate little hands while developing fine motor skills and problem-solving abilities.</p>
+                <ul class="feature-list">
+                    <li>Color-coded locks and keys</li>
+                    <li>Rotating gears and dials</li>
+                    <li>Light switches and toggles</li>
+                    <li>Shape sorting panels</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 3: Premium Materials -->
+        <section class="scroll-section section-content align-left"
+                 data-enter="40" data-leave="54" data-animation="slide-left">
+            <div class="section-inner">
+                <span class="section-label">003 / Materials</span>
+                <h2 class="section-heading">Premium Wood Construction</h2>
+                <p class="section-body">FSC-certified birch plywood with non-toxic, child-safe finishes. Built to withstand years of enthusiastic play while maintaining its beauty.</p>
+                <div class="material-note">
+                    <span class="note-highlight">3 thickness options</span>
+                    <span class="note-text">from 1.2cm to 2.5cm for every need and budget</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Stats (Full dark overlay) -->
+        <section class="scroll-section section-stats"
+                 data-enter="52" data-leave="70" data-animation="stagger-up">
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number" data-value="2" data-decimals="0">0</span>
+                    <span class="stat-separator">-</span>
+                    <span class="stat-number" data-value="13" data-decimals="0">0</span>
+                    <span class="stat-suffix">yrs</span>
+                    <span class="stat-label">Age Range</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-value="12" data-decimals="0">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">Interactive Features</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-value="5" data-decimals="0">0</span>
+                    <span class="stat-suffix">Certs</span>
+                    <span class="stat-label">Safety Standards</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-value="100" data-decimals="0">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Safe Materials</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Safety -->
+        <section class="scroll-section section-content align-left"
+                 data-enter="68" data-leave="80" data-animation="rotate-in">
+            <div class="section-inner">
+                <span class="section-label">004 / Safety</span>
+                <h2 class="section-heading">Safety First Design</h2>
+                <p class="section-body">Every edge is rounded, every finish is non-toxic, and every component meets or exceeds international safety standards. Peace of mind for parents, freedom to explore for children.</p>
+                <div class="certifications">
+                    <span class="cert-badge">CE</span>
+                    <span class="cert-badge">CPC</span>
+                    <span class="cert-badge">EN71</span>
+                    <span class="cert-badge">CPSC</span>
+                    <span class="cert-badge">ASTM</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Benefits -->
+        <section class="scroll-section section-content align-left"
+                 data-enter="78" data-leave="90" data-animation="scale-up">
+            <div class="section-inner">
+                <span class="section-label">005 / Benefits</span>
+                <h2 class="section-heading">Skills That Last a Lifetime</h2>
+                <p class="section-body">The Busy House isn't just a toy—it's an investment in your child's development. From fine motor skills to problem-solving, every interaction builds essential capabilities.</p>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <span class="benefit-num">01</span>
+                        <span class="benefit-text">Fine motor skills</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-num">02</span>
+                        <span class="benefit-text">Problem solving</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-num">03</span>
+                        <span class="benefit-text">Independence</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-num">04</span>
+                        <span class="benefit-text">Concentration</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: CTA (Persists) -->
+        <section class="scroll-section section-cta align-left"
+                 data-enter="88" data-leave="100" data-animation="clip-reveal" data-persist="true">
+            <div class="section-inner">
+                <span class="section-label">006 / Get Started</span>
+                <h2 class="section-heading">Ready to Inspire Learning?</h2>
+                <p class="section-body">Join thousands of families and educators who have discovered the joy of learning through play. Starting from $31.05 per unit.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-primary btn-large">Shop Now</a>
+                    <a href="#" class="btn-secondary">Request Quote</a>
+                </div>
+                <p class="cta-note">Free shipping on orders over $200 • 30-day satisfaction guarantee</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
